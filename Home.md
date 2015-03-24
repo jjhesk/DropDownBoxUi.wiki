@@ -2,7 +2,7 @@ Welcome to the DropDownBoxUi wiki!
 ===================
 Facebutton support
 
-Added portion support and buttonface support.
+Started from [v0.04](https://github.com/jjhesk/DropDownBoxUi/releases/tag/v0.04). Added portion support and buttonface support.
 
 First just do the setups
 ```java
@@ -32,6 +32,7 @@ and then the implementations highlighted in comments.
         g.setWeightSum(sum);
         g.requestLayout();
 ```
+Since [v0.03](https://github.com/jjhesk/DropDownBoxUi/releases/tag/v0.03)
 To set the hard code label from string
 ```java
                d.setLabel(YOUR CUSTOM STRING);
