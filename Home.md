@@ -23,22 +23,22 @@ and then the implementations highlighted in comments.
    
 
             d
-                    .setButtonFace(R.drawable.hb_back)  //custom face button drawable
-                    .setPortionAuto(por3[i])
-                    .setLabel(labels[i]);
+             .setButtonFace(R.drawable.hb_back)  //custom face button drawable
+             .setPortionAuto(por3[i])   //making normal portion from 1.0f full
+             .setLabel(labels[i]);
 
             g.addView(d);
         }
         g.setWeightSum(sum);
         g.requestLayout();
 ```
-
+To set the hard code label from string
+```java
+               d.setLabel(YOUR CUSTOM STRING);
+```
 To hardcode or calculate the exact pixel from using the screen width.
 ```java
-
-                  d
-                    .initPortionCalculation(this)
-                    .setPortion(YOUR CUSTOM PORTION, 10)
-                    .setLabel(YOUR CUSTOM STRING);
-
+               d
+                .initPortionCalculation(this)
+                .setPortion(YOUR CUSTOM PORTION, 10);
 ```
