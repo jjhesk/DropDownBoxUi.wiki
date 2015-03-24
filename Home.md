@@ -14,7 +14,7 @@ First just do the setups
 
 ```
 
-and then the implementations
+and then the implementations highlighted in comments.
 ```java
 
  LinearLayout g = (LinearLayout) findViewById(R.id.lvt);
@@ -23,7 +23,7 @@ and then the implementations
    
 
             d
-                    //.setButtonFace(R.drawable.hb_back)
+                    .setButtonFace(R.drawable.hb_back)  //custom face button drawable
                     .setPortionAuto(por3[i])
                     .setLabel(labels[i]);
 
@@ -31,4 +31,14 @@ and then the implementations
         }
         g.setWeightSum(sum);
         g.requestLayout();
+```
+
+To hardcode or calculate the exact pixel from using the screen width.
+```java
+
+                  d
+                    .initPortionCalculation(this)
+                    .setPortion(YOUR CUSTOM PORTION, 10)
+                    .setLabel(YOUR CUSTOM STRING);
+
 ```
